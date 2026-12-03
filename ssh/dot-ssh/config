@@ -1,5 +1,7 @@
 AddKeysToAgent yes
 IdentityFile ~/.ssh/id_ed25519_sk
-HostKeyAlgorithms ssh-ed25519-cert-v01@openssh.com,ssh-ed25519
+
+HostKeyAlgorithms ^ssh-mldsa44-ed25519,ssh-ed25519
+KexAlgorithms ^mlkem768nistp256-sha256,mlkem768x25519-sha256
 
 Include host_config/*
